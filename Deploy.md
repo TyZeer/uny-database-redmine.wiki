@@ -1,4 +1,4 @@
-▎Деплой приложения Spring MVC с MySQL
+▎Деплой приложения uny-redmine-database с MySQL
 
 ▎Шаг 1: Установка необходимых инструментов
 
@@ -17,7 +17,7 @@
    CREATE DATABASE redmine_db;
    
 
-3. Настройте соединение: В вашем приложении Spring MVC отредактируйте файл application.properties или application.yml, чтобы настроить соединение с базой данных:
+3. Настройте соединение: В вашем приложении uny-redmine-database отредактируйте файл application.properties, чтобы настроить соединение с базой данных:
 
    
    spring.datasource.url=jdbc:mysql://localhost:3306/redmine_db
